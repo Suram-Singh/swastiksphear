@@ -1,0 +1,26 @@
+# Composer vendor directory
+/vendor/
+
+# CodeIgniter 4 writable directory contents (cache, session, uploads, logs, debugbar)
+/writable/backups/*
+/writable/cache/*
+/writable/debugbar/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+
+# Ignore env configuration files
+.env
+.env.*
+
+# Ignore phpunit test cache
+.phpunit.result.cache
+
+# IDEs, Editors, and OS files
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+public_html/swastiksphere
